@@ -8,10 +8,8 @@
 * Steam API апи ключ от стима получить его можно [здесь ](https://steamcommunity.com/dev/apikey)  необходимо указать домен хоста http://localhost/
 * Steamguard file patch необходимо создать файл в txt формате и указать там [Данные ](https://pastebin.com/B8dSdecW)
 > Steamid нужно указать цифры Steamid64 получить их можно здесь [Steamid64](https://steamrep.com/)
-* shared_secret
-> shared_secret нужно скопировать из вашего sda файла 
+* shared_secret нужно скопировать из вашего sda файла 
 * identity_secret нужно скопировать из вашего sda файла 
-> identity_secret нужно скопировать из вашего sda файла 
 * После чего необходимо указать путь до txt файла 
 
 * _При повторном запуске бота вы можете просто нажать на кнопку insert и все данные автоматически заполняется_
